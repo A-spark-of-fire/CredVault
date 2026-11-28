@@ -1,0 +1,9 @@
+node_modules
+.env
+cache
+artifacts
+frontend/dist
+frontend/node_modules
+coverage
+coverage.json
+.DS_Store
